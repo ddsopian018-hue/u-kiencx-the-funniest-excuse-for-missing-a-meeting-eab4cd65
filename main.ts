@@ -2,9 +2,13 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const line =
-  "Sorry, I presented next door to six empty chairs, and the office plant gave me a standing ovation.";
+  "Sorry, my toddler froze my car keys inside a lasagna, and I spent forty minutes defrosting my only alibi.";
 
-if (line.split(/\s+/).length > 20 || line.length > 150) {
+if (
+  line.includes("\n") ||
+  line.trim().split(/\s+/).length > 20 ||
+  line.length > 150
+) {
   throw new Error("entry line exceeds the competition limits");
 }
 

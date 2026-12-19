@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65/ddsopian018-hue/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65/rank.svg)](https://make.fun/bounty/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65)
 [![reward](https://make.fun/badge/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65/ddsopian018-hue/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65/reward.svg)](https://make.fun/bounty/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65)
 
-A one-line excuse for missing a meeting: the presentation happened, just next door, to six empty chairs and one very appreciative office plant. The program writes that single sentence to `entry.txt` in the output directory (`MAKEFUN_OUTPUT_DIR` when set, otherwise `/output`).
+A one-line excuse for missing a meeting: a toddler froze the car keys inside a lasagna, and forty minutes went to defrosting the only alibi. The program writes that single sentence to `entry.txt` in the output directory (`MAKEFUN_OUTPUT_DIR` when set, otherwise `/output`).
 
 ## Run it
 
